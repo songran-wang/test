@@ -1,0 +1,50 @@
+[
+  {
+    "id": "TC001",
+    "title": "Health check endpoint returns 200 and status ok",
+    "description": "GET /api/v1/health returns 200 with status ok and app info",
+    "category": "functional",
+    "priority": "High",
+    "steps": [
+      { "type": "action", "description": "Send GET request to /api/v1/health" },
+      { "type": "assertion", "description": "Verify response status code is 200" },
+      { "type": "assertion", "description": "Verify response body contains status equal to ok" }
+    ]
+  },
+  {
+    "id": "TC002",
+    "title": "Root endpoint returns API info",
+    "description": "GET / returns 200 with app and api prefix",
+    "category": "functional",
+    "priority": "High",
+    "steps": [
+      { "type": "action", "description": "Send GET request to /" },
+      { "type": "assertion", "description": "Verify response status code is 200" },
+      { "type": "assertion", "description": "Verify response body contains app and api fields" }
+    ]
+  },
+  {
+    "id": "TC003",
+    "title": "User registration creates user",
+    "description": "POST /api/v1/users with valid payload returns 201 and user data",
+    "category": "functional",
+    "priority": "High",
+    "steps": [
+      { "type": "action", "description": "Send POST to /api/v1/users with email, username, password, full_name" },
+      { "type": "assertion", "description": "Verify response status code is 201" },
+      { "type": "assertion", "description": "Verify response contains email and username, no hashed_password" }
+    ]
+  },
+  {
+    "id": "TC004",
+    "title": "Login with valid credentials returns token",
+    "description": "POST /api/v1/auth/login returns 200 with access_token",
+    "category": "functional",
+    "priority": "High",
+    "steps": [
+      { "type": "action", "description": "Send POST to /api/v1/auth/login with username and password" },
+      { "type": "assertion", "description": "Verify response status code is 200" },
+      { "type": "assertion", "description": "Verify response contains access_token and token_type bearer" }
+    ]
+  }
+]

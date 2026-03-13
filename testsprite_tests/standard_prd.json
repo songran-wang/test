@@ -1,0 +1,66 @@
+{
+  "productName": "Demo Full-Stack Application (API + Web Client)",
+  "type": "backend",
+  "baseUrl": "http://localhost:8000",
+  "apiPrefix": "/api/v1",
+  "purpose": "REST API backend with user management, authentication, categories, products, and orders. JWT auth, FastAPI, SQLAlchemy.",
+  "features": [
+    {
+      "name": "Health Check API",
+      "endpoints": [
+        { "method": "GET", "path": "/api/v1/health", "authRequired": false },
+        { "method": "GET", "path": "/api/v1/health/db", "authRequired": false }
+      ]
+    },
+    {
+      "name": "Authentication API",
+      "endpoints": [
+        { "method": "POST", "path": "/api/v1/auth/login", "authRequired": false },
+        { "method": "POST", "path": "/api/v1/auth/refresh", "authRequired": false },
+        { "method": "GET", "path": "/api/v1/auth/me", "authRequired": true }
+      ]
+    },
+    {
+      "name": "User Management API",
+      "endpoints": [
+        { "method": "POST", "path": "/api/v1/users", "authRequired": false },
+        { "method": "GET", "path": "/api/v1/users", "authRequired": true },
+        { "method": "GET", "path": "/api/v1/users/{user_id}", "authRequired": true },
+        { "method": "PATCH", "path": "/api/v1/users/{user_id}", "authRequired": true },
+        { "method": "DELETE", "path": "/api/v1/users/{user_id}", "authRequired": true }
+      ]
+    },
+    {
+      "name": "Category Management API",
+      "endpoints": [
+        { "method": "POST", "path": "/api/v1/categories", "authRequired": true },
+        { "method": "GET", "path": "/api/v1/categories", "authRequired": true },
+        { "method": "GET", "path": "/api/v1/categories/paginated", "authRequired": true },
+        { "method": "GET", "path": "/api/v1/categories/{category_id}", "authRequired": true },
+        { "method": "PATCH", "path": "/api/v1/categories/{category_id}", "authRequired": true },
+        { "method": "DELETE", "path": "/api/v1/categories/{category_id}", "authRequired": true }
+      ]
+    },
+    {
+      "name": "Item Management API",
+      "endpoints": [
+        { "method": "POST", "path": "/api/v1/items", "authRequired": true },
+        { "method": "GET", "path": "/api/v1/items", "authRequired": false },
+        { "method": "GET", "path": "/api/v1/items/{item_id}", "authRequired": false },
+        { "method": "GET", "path": "/api/v1/items/slug/{slug}", "authRequired": false },
+        { "method": "PATCH", "path": "/api/v1/items/{item_id}", "authRequired": true },
+        { "method": "DELETE", "path": "/api/v1/items/{item_id}", "authRequired": true }
+      ]
+    },
+    {
+      "name": "Order Management API",
+      "endpoints": [
+        { "method": "POST", "path": "/api/v1/orders", "authRequired": true },
+        { "method": "GET", "path": "/api/v1/orders", "authRequired": true },
+        { "method": "GET", "path": "/api/v1/orders/admin", "authRequired": true },
+        { "method": "GET", "path": "/api/v1/orders/{order_id}", "authRequired": true },
+        { "method": "PATCH", "path": "/api/v1/orders/{order_id}", "authRequired": true }
+      ]
+    }
+  ]
+}

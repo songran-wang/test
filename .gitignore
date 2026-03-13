@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+*.db
+backend/app.db
+.env
+.venv/
+venv/
+
+# Node
+node_modules/
+dist/
+*.local
+
+# TestSprite 运行时（含可能敏感配置）
+testsprite_tests/tmp/
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
