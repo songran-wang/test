@@ -1,0 +1,327 @@
+{"timestamp":"2026-03-12T01:09:11.725Z","level":"debug","message":"Generate code and execute params","context":{"projectName":"试验","projectPath":"d:\\testsprite\\试验","testIds":[],"serverMode":"development"}}
+{"timestamp":"2026-03-12T01:09:11.744Z","level":"error","message":"checkPortListening tcp error: 8000 localhost\nAggregateError"}
+{"timestamp":"2026-03-12T01:09:12.256Z","level":"error","message":"checkPortListening tcp error: 8000 localhost\nAggregateError"}
+{"timestamp":"2026-03-12T01:09:12.761Z","level":"error","message":"checkPortListening tcp error: 8000 localhost\nAggregateError"}
+{"timestamp":"2026-03-12T01:09:13.269Z","level":"error","message":"checkPortListening tcp error: 8000 localhost\nAggregateError"}
+{"timestamp":"2026-03-12T01:10:29.426Z","level":"debug","message":"Generate code and execute params","context":{"projectName":"试验","projectPath":"d:\\testsprite\\试验","testIds":[],"serverMode":"development"}}
+{"timestamp":"2026-03-12T01:10:29.444Z","level":"info","message":"HTTP server started successfully on port 13365"}
+{"timestamp":"2026-03-12T01:14:10.062Z","level":"debug","message":"Generate code and execute params","context":{"projectName":"试验","projectPath":"d:\\testsprite\\试验","testIds":[],"serverMode":"development"}}
+{"timestamp":"2026-03-12T01:14:10.093Z","level":"info","message":"HTTP server started successfully on port 13690"}
+{"timestamp":"2026-03-12T01:18:18.026Z","level":"debug","message":"Generate code and execute params","context":{"projectName":"试验","projectPath":"d:\\testsprite\\试验","testIds":[],"serverMode":"development"}}
+{"timestamp":"2026-03-12T01:18:18.047Z","level":"info","message":"Attempting to start server (attempt 1/3)"}
+{"timestamp":"2026-03-12T01:20:03.348Z","level":"debug","message":"Generate code and execute params","context":{"projectName":"试验","projectPath":"d:\\testsprite\\试验","testIds":[],"serverMode":"development"}}
+{"timestamp":"2026-03-12T01:20:03.372Z","level":"info","message":"HTTP server started successfully on port 14507"}
+{"timestamp":"2026-03-12T01:26:09.405Z","level":"debug","message":"Generate code and execute params","context":{"projectName":"试验","projectPath":"d:\\testsprite\\试验","testIds":[],"serverMode":"development"}}
+{"timestamp":"2026-03-12T01:26:09.424Z","level":"info","message":"Attempting to start server (attempt 1/3)"}
+{"timestamp":"2026-03-12T01:26:09.438Z","level":"info","message":"Attempting to start HTTP proxy (attempt 1/3)"}
+{"timestamp":"2026-03-13T21:34:11.704Z","level":"debug","message":"Generate code and execute params","context":{"projectName":"试验","projectPath":"d:\\testsprite\\试验","testIds":[],"serverMode":"development"}}
+{"timestamp":"2026-03-13T21:34:11.723Z","level":"error","message":"checkPortListening tcp error: 8000 localhost\nAggregateError"}
+{"timestamp":"2026-03-13T21:34:12.233Z","level":"error","message":"checkPortListening tcp error: 8000 localhost\nAggregateError"}
+{"timestamp":"2026-03-13T21:34:12.744Z","level":"error","message":"checkPortListening tcp error: 8000 localhost\nAggregateError"}
+{"timestamp":"2026-03-13T21:34:13.251Z","level":"error","message":"checkPortListening tcp error: 8000 localhost\nAggregateError"}
+{"timestamp":"2026-03-13T21:34:13.761Z","level":"info","message":"checkPortListening tcp failed, trying http fallback: 8000 localhost"}
+{"timestamp":"2026-03-13T21:34:13.790Z","level":"error","message":"checkPortListening tcp error: 8000 localhost\nAggregateError"}
+{"timestamp":"2026-03-13T21:34:13.772Z","level":"error","message":"checkPortListening failed (tcp + http): 8000 localhost"}
+{"timestamp":"2026-03-13T21:34:13.772Z","level":"info","message":"Attempting to start server (attempt 1/3)"}
+{"timestamp":"2026-03-13T21:34:14.306Z","level":"error","message":"checkPortListening tcp error: 8000 localhost\nAggregateError"}
+{"timestamp":"2026-03-13T21:34:13.771Z","level":"error","message":"checkPortListening http check failed: http://localhost:8000/ TypeError: fetch failed"}
+{"timestamp":"2026-03-13T21:34:13.775Z","level":"info","message":"HTTP server started successfully on port 58050"}
+{"timestamp":"2026-03-13T21:34:14.817Z","level":"error","message":"checkPortListening tcp error: 8000 localhost\nAggregateError"}
+{"timestamp":"2026-03-13T21:34:15.328Z","level":"error","message":"checkPortListening tcp error: 8000 localhost\nAggregateError"}
+{"timestamp":"2026-03-13T21:34:15.833Z","level":"error","message":"checkPortListening tcp error: 8000 localhost\nAggregateError"}
+{"timestamp":"2026-03-13T21:34:16.345Z","level":"error","message":"checkPortListening tcp error: 8000 localhost\nAggregateError"}
+{"timestamp":"2026-03-13T21:34:16.861Z","level":"error","message":"checkPortListening tcp error: 8000 localhost\nAggregateError"}
+{"timestamp":"2026-03-13T21:34:17.373Z","level":"error","message":"checkPortListening tcp error: 8000 localhost\nAggregateError"}
+{"timestamp":"2026-03-13T21:34:17.897Z","level":"error","message":"checkPortListening tcp error: 8000 localhost\nAggregateError"}
+{"timestamp":"2026-03-13T21:34:18.405Z","level":"error","message":"checkPortListening tcp error: 8000 localhost\nAggregateError"}
+{"timestamp":"2026-03-13T21:34:18.918Z","level":"error","message":"checkPortListening tcp error: 8000 localhost\nAggregateError"}
+{"timestamp":"2026-03-13T21:34:19.427Z","level":"error","message":"checkPortListening tcp error: 8000 localhost\nAggregateError"}
+{"timestamp":"2026-03-13T21:34:19.941Z","level":"error","message":"checkPortListening tcp error: 8000 localhost\nAggregateError"}
+{"timestamp":"2026-03-13T21:34:20.445Z","level":"error","message":"checkPortListening tcp error: 8000 localhost\nAggregateError"}
+{"timestamp":"2026-03-13T21:34:20.956Z","level":"error","message":"checkPortListening tcp error: 8000 localhost\nAggregateError"}
+{"timestamp":"2026-03-13T21:34:21.462Z","level":"error","message":"checkPortListening tcp error: 8000 localhost\nAggregateError"}
+{"timestamp":"2026-03-13T21:35:04.924Z","level":"debug","message":"Generate code and execute params","context":{"projectName":"试验","projectPath":"d:\\testsprite\\试验","testIds":[],"serverMode":"development"}}
+{"timestamp":"2026-03-13T21:35:04.955Z","level":"info","message":"HTTP server started successfully on port 58334"}
+{"timestamp":"2026-03-13T21:37:41.137Z","level":"debug","message":"Generate code and execute params","context":{"projectName":"试验","projectPath":"d:\\testsprite\\试验","testIds":[],"serverMode":"development"}}
+{"timestamp":"2026-03-13T21:37:41.159Z","level":"info","message":"HTTP server started successfully on port 58710"}
+{"timestamp":"2026-03-13T22:22:24.189Z","level":"debug","message":"Generate code and execute params","context":{"projectName":"试验","projectPath":"d:\\testsprite\\试验","testIds":[],"serverMode":"development"}}
+{"timestamp":"2026-03-13T22:22:24.206Z","level":"info","message":"Attempting to start server (attempt 1/3)"}
+{"timestamp":"2026-03-13T22:22:24.220Z","level":"info","message":"Attempting to start HTTP proxy (attempt 1/3)"}
+{"timestamp":"2026-03-13T22:22:24.207Z","level":"info","message":"HTTP server started successfully on port 5187"}
+{"timestamp":"2026-03-13T22:22:24.221Z","level":"info","message":"HTTP proxy started successfully on port 5190"}
+{"timestamp":"2026-03-13T22:22:24.660Z","level":"info","message":"📋 Config: localhost:5190 -> tun.testsprite.com:7300"}
+{"timestamp":"2026-03-13T22:22:24.661Z","level":"info","message":"⏱️ Network timeout: 10000ms, Auth: enabled"}
+{"timestamp":"2026-03-13T22:22:24.879Z","level":"info","message":"Verifying tunnel connectivity..."}
+{"timestamp":"2026-03-13T22:22:24.660Z","level":"info","message":"🚀 Starting tunnel client: 0a6cea99-305c-4943-b9d3-6fd87d6a0a59"}
+{"timestamp":"2026-03-13T22:22:24.879Z","level":"info","message":"proxy: [REDACTED]tun.testsprite.com:8080"}
+{"timestamp":"2026-03-13T22:22:25.087Z","level":"info","message":"✅ Tunnel established, remote port: 8080"}
+{"timestamp":"2026-03-13T22:22:24.879Z","level":"info","message":"Tunnel probe attempt 1/2 through tun.testsprite.com:8080 to http://localhost:8000..."}
+{"timestamp":"2026-03-13T22:22:25.254Z","level":"info","message":"🔄 [1] New connection request: 5065d315-d807-491b-8043-5ac8f97d81ae"}
+{"timestamp":"2026-03-13T22:22:25.254Z","level":"info","message":"TIME: connection-1"}
+{"timestamp":"2026-03-13T22:22:24.661Z","level":"info","message":"🔗 Establishing control connection..."}
+{"timestamp":"2026-03-13T22:22:25.364Z","level":"info","message":"✅ [1] Remote connection established"}
+{"timestamp":"2026-03-13T22:22:25.366Z","level":"info","message":"👋 [1] Hello message sent"}
+{"timestamp":"2026-03-13T22:22:25.255Z","level":"info","message":"TIME: remote-connect-1"}
+{"timestamp":"2026-03-13T22:22:25.363Z","level":"info","message":"TIME END: remote-connect-1"}
+{"timestamp":"2026-03-13T22:22:25.366Z","level":"info","message":"🤝 [1] Starting handshake"}
+{"timestamp":"2026-03-13T22:22:25.766Z","level":"info","message":"Tunnel connectivity verified."}
+{"timestamp":"2026-03-13T22:22:25.255Z","level":"info","message":"🌐 [1] Connecting to remote tun.testsprite.com:7300"}
+{"timestamp":"2026-03-13T22:22:25.255Z","level":"info","message":"🔗 [1] Starting handleConnection for 5065d315-d807-491b-8043-5ac8f97d81ae"}
+{"timestamp":"2026-03-13T22:22:25.364Z","level":"info","message":"📡 [1] Connecting to local localhost:5190"}
+{"timestamp":"2026-03-13T22:22:25.364Z","level":"info","message":"local-connect-1"}
+{"timestamp":"2026-03-13T22:22:25.766Z","level":"info","message":"Tunnel probe succeeded on attempt 1: status=200"}
+{"timestamp":"2026-03-13T22:22:25.366Z","level":"info","message":"🔐 [1] Performing authentication"}
+{"timestamp":"2026-03-13T22:22:25.452Z","level":"info","message":"✅ [1] Authentication completed"}
+{"timestamp":"2026-03-13T22:22:25.366Z","level":"info","message":"✅ [1] Local connection established"}
+{"timestamp":"2026-03-13T22:22:25.453Z","level":"info","message":"🔄 [1] Starting data proxy"}
+{"timestamp":"2026-03-13T22:22:25.365Z","level":"info","message":"TIME END: local-connect-1"}
+{"timestamp":"2026-03-13T22:22:25.452Z","level":"info","message":"✋ [1] Sending Accept message for 5065d315-d807-491b-8043-5ac8f97d81ae"}
+{"timestamp":"2026-03-13T22:22:25.453Z","level":"info","message":"✅ [1] Connection 5065d315-d807-491b-8043-5ac8f97d81ae fully established and proxying"}
+{"timestamp":"2026-03-13T22:22:25.453Z","level":"info","message":"TIME END: connection-1"}
+{"timestamp":"2026-03-13T22:22:36.634Z","level":"info","message":"🔄 [2] New connection request: dc02824e-1ba8-427f-a22b-f4b67b518b49"}
+{"timestamp":"2026-03-13T22:22:36.716Z","level":"info","message":"TIME END: remote-connect-2"}
+{"timestamp":"2026-03-13T22:22:36.635Z","level":"info","message":"TIME: remote-connect-2"}
+{"timestamp":"2026-03-13T22:22:36.817Z","level":"info","message":"✅ [2] Authentication completed"}
+{"timestamp":"2026-03-13T22:22:36.818Z","level":"info","message":"🔄 [2] Starting data proxy"}
+{"timestamp":"2026-03-13T22:22:36.635Z","level":"info","message":"TIME: connection-2"}
+{"timestamp":"2026-03-13T22:22:36.717Z","level":"info","message":"📡 [2] Connecting to local localhost:5190"}
+{"timestamp":"2026-03-13T22:22:36.818Z","level":"info","message":"TIME END: connection-2"}
+{"timestamp":"2026-03-13T22:22:37.158Z","level":"info","message":"TIME: connection-3"}
+{"timestamp":"2026-03-13T22:22:37.247Z","level":"info","message":"📡 [3] Connecting to local localhost:5190"}
+{"timestamp":"2026-03-13T22:22:37.158Z","level":"info","message":"TIME: remote-connect-3"}
+{"timestamp":"2026-03-13T22:22:37.327Z","level":"info","message":"✅ [3] Authentication completed"}
+{"timestamp":"2026-03-13T22:22:37.248Z","level":"info","message":"local-connect-3"}
+{"timestamp":"2026-03-13T22:22:36.635Z","level":"info","message":"🌐 [2] Connecting to remote tun.testsprite.com:7300"}
+{"timestamp":"2026-03-13T22:22:36.635Z","level":"info","message":"🔗 [2] Starting handleConnection for dc02824e-1ba8-427f-a22b-f4b67b518b49"}
+{"timestamp":"2026-03-13T22:22:36.717Z","level":"info","message":"✅ [2] Remote connection established"}
+{"timestamp":"2026-03-13T22:22:36.720Z","level":"info","message":"TIME END: local-connect-2"}
+{"timestamp":"2026-03-13T22:22:36.718Z","level":"info","message":"local-connect-2"}
+{"timestamp":"2026-03-13T22:22:36.720Z","level":"info","message":"✅ [2] Local connection established"}
+{"timestamp":"2026-03-13T22:22:36.720Z","level":"info","message":"🔐 [2] Performing authentication"}
+{"timestamp":"2026-03-13T22:22:36.720Z","level":"info","message":"👋 [2] Hello message sent"}
+{"timestamp":"2026-03-13T22:22:36.720Z","level":"info","message":"🤝 [2] Starting handshake"}
+{"timestamp":"2026-03-13T22:22:37.157Z","level":"info","message":"🔄 [3] New connection request: 438cb4e7-a874-4e4a-80c8-8e52e541382d"}
+{"timestamp":"2026-03-13T22:22:36.818Z","level":"info","message":"✅ [2] Connection dc02824e-1ba8-427f-a22b-f4b67b518b49 fully established and proxying"}
+{"timestamp":"2026-03-13T22:22:36.817Z","level":"info","message":"✋ [2] Sending Accept message for dc02824e-1ba8-427f-a22b-f4b67b518b49"}
+{"timestamp":"2026-03-13T22:22:37.251Z","level":"info","message":"🤝 [3] Starting handshake"}
+{"timestamp":"2026-03-13T22:22:37.621Z","level":"info","message":"🔄 [4] New connection request: e8ec9d0d-6fa1-438f-8c29-29f670533f82"}
+{"timestamp":"2026-03-13T22:22:37.328Z","level":"info","message":"🔄 [3] Starting data proxy"}
+{"timestamp":"2026-03-13T22:22:37.707Z","level":"info","message":"TIME END: remote-connect-4"}
+{"timestamp":"2026-03-13T22:22:37.622Z","level":"info","message":"🌐 [4] Connecting to remote tun.testsprite.com:7300"}
+{"timestamp":"2026-03-13T22:22:37.791Z","level":"info","message":"✅ [4] Authentication completed"}
+{"timestamp":"2026-03-13T22:22:37.707Z","level":"info","message":"📡 [4] Connecting to local localhost:5190"}
+{"timestamp":"2026-03-13T22:22:37.158Z","level":"info","message":"🔗 [3] Starting handleConnection for 438cb4e7-a874-4e4a-80c8-8e52e541382d"}
+{"timestamp":"2026-03-13T22:22:37.158Z","level":"info","message":"🌐 [3] Connecting to remote tun.testsprite.com:7300"}
+{"timestamp":"2026-03-13T22:22:37.792Z","level":"info","message":"✅ [4] Connection e8ec9d0d-6fa1-438f-8c29-29f670533f82 fully established and proxying"}
+{"timestamp":"2026-03-13T22:22:37.622Z","level":"info","message":"🔗 [4] Starting handleConnection for e8ec9d0d-6fa1-438f-8c29-29f670533f82"}
+{"timestamp":"2026-03-13T22:22:37.250Z","level":"info","message":"✅ [3] Local connection established"}
+{"timestamp":"2026-03-13T22:22:37.247Z","level":"info","message":"✅ [3] Remote connection established"}
+{"timestamp":"2026-03-13T22:22:37.247Z","level":"info","message":"TIME END: remote-connect-3"}
+{"timestamp":"2026-03-13T22:22:37.251Z","level":"info","message":"🔐 [3] Performing authentication"}
+{"timestamp":"2026-03-13T22:22:37.250Z","level":"info","message":"TIME END: local-connect-3"}
+{"timestamp":"2026-03-13T22:22:37.251Z","level":"info","message":"👋 [3] Hello message sent"}
+{"timestamp":"2026-03-13T22:22:37.707Z","level":"info","message":"✅ [4] Remote connection established"}
+{"timestamp":"2026-03-13T22:22:37.329Z","level":"info","message":"TIME END: connection-3"}
+{"timestamp":"2026-03-13T22:22:37.328Z","level":"info","message":"✅ [3] Connection 438cb4e7-a874-4e4a-80c8-8e52e541382d fully established and proxying"}
+{"timestamp":"2026-03-13T22:22:37.328Z","level":"info","message":"✋ [3] Sending Accept message for 438cb4e7-a874-4e4a-80c8-8e52e541382d"}
+{"timestamp":"2026-03-13T22:22:37.791Z","level":"info","message":"✋ [4] Sending Accept message for e8ec9d0d-6fa1-438f-8c29-29f670533f82"}
+{"timestamp":"2026-03-13T22:22:38.172Z","level":"info","message":"TIME: connection-5"}
+{"timestamp":"2026-03-13T22:22:38.257Z","level":"info","message":"📡 [5] Connecting to local localhost:5190"}
+{"timestamp":"2026-03-13T22:22:38.172Z","level":"info","message":"🔗 [5] Starting handleConnection for cb885ff7-ba5b-47b4-bec8-dda01a2a2c54"}
+{"timestamp":"2026-03-13T22:22:38.338Z","level":"info","message":"✋ [5] Sending Accept message for cb885ff7-ba5b-47b4-bec8-dda01a2a2c54"}
+{"timestamp":"2026-03-13T22:22:37.622Z","level":"info","message":"TIME: connection-4"}
+{"timestamp":"2026-03-13T22:22:37.623Z","level":"info","message":"TIME: remote-connect-4"}
+{"timestamp":"2026-03-13T22:22:37.707Z","level":"info","message":"local-connect-4"}
+{"timestamp":"2026-03-13T22:22:37.709Z","level":"info","message":"🔐 [4] Performing authentication"}
+{"timestamp":"2026-03-13T22:22:37.708Z","level":"info","message":"TIME END: local-connect-4"}
+{"timestamp":"2026-03-13T22:22:37.709Z","level":"info","message":"👋 [4] Hello message sent"}
+{"timestamp":"2026-03-13T22:22:37.709Z","level":"info","message":"✅ [4] Local connection established"}
+{"timestamp":"2026-03-13T22:22:37.709Z","level":"info","message":"🤝 [4] Starting handshake"}
+{"timestamp":"2026-03-13T22:22:38.337Z","level":"info","message":"✅ [5] Authentication completed"}
+{"timestamp":"2026-03-13T22:22:38.172Z","level":"info","message":"🌐 [5] Connecting to remote tun.testsprite.com:7300"}
+{"timestamp":"2026-03-13T22:22:37.791Z","level":"info","message":"🔄 [4] Starting data proxy"}
+{"timestamp":"2026-03-13T22:22:37.792Z","level":"info","message":"TIME END: connection-4"}
+{"timestamp":"2026-03-13T22:22:38.257Z","level":"info","message":"local-connect-5"}
+{"timestamp":"2026-03-13T22:22:38.637Z","level":"info","message":"TIME: connection-6"}
+{"timestamp":"2026-03-13T22:22:38.338Z","level":"info","message":"✅ [5] Connection cb885ff7-ba5b-47b4-bec8-dda01a2a2c54 fully established and proxying"}
+{"timestamp":"2026-03-13T22:22:38.730Z","level":"info","message":"local-connect-6"}
+{"timestamp":"2026-03-13T22:22:38.637Z","level":"info","message":"🔗 [6] Starting handleConnection for 9d8c8323-8ef7-4cdc-8182-7cad1165728c"}
+{"timestamp":"2026-03-13T22:22:38.810Z","level":"info","message":"✅ [6] Authentication completed"}
+{"timestamp":"2026-03-13T22:22:38.730Z","level":"info","message":"📡 [6] Connecting to local localhost:5190"}
+{"timestamp":"2026-03-13T22:22:38.172Z","level":"info","message":"TIME: remote-connect-5"}
+{"timestamp":"2026-03-13T22:22:38.172Z","level":"info","message":"🔄 [5] New connection request: cb885ff7-ba5b-47b4-bec8-dda01a2a2c54"}
+{"timestamp":"2026-03-13T22:22:38.811Z","level":"info","message":"✅ [6] Connection 9d8c8323-8ef7-4cdc-8182-7cad1165728c fully established and proxying"}
+{"timestamp":"2026-03-13T22:22:38.638Z","level":"info","message":"🌐 [6] Connecting to remote tun.testsprite.com:7300"}
+{"timestamp":"2026-03-13T22:22:38.258Z","level":"info","message":"🤝 [5] Starting handshake"}
+{"timestamp":"2026-03-13T22:22:38.257Z","level":"info","message":"✅ [5] Remote connection established"}
+{"timestamp":"2026-03-13T22:22:38.258Z","level":"info","message":"👋 [5] Hello message sent"}
+{"timestamp":"2026-03-13T22:22:38.258Z","level":"info","message":"🔐 [5] Performing authentication"}
+{"timestamp":"2026-03-13T22:22:38.258Z","level":"info","message":"✅ [5] Local connection established"}
+{"timestamp":"2026-03-13T22:22:38.257Z","level":"info","message":"TIME END: remote-connect-5"}
+{"timestamp":"2026-03-13T22:22:38.258Z","level":"info","message":"TIME END: local-connect-5"}
+{"timestamp":"2026-03-13T22:22:38.729Z","level":"info","message":"TIME END: remote-connect-6"}
+{"timestamp":"2026-03-13T22:22:38.338Z","level":"info","message":"🔄 [5] Starting data proxy"}
+{"timestamp":"2026-03-13T22:22:38.339Z","level":"info","message":"TIME END: connection-5"}
+{"timestamp":"2026-03-13T22:22:38.811Z","level":"info","message":"🔄 [6] Starting data proxy"}
+{"timestamp":"2026-03-13T22:22:38.638Z","level":"info","message":"TIME: remote-connect-6"}
+{"timestamp":"2026-03-13T22:22:38.637Z","level":"info","message":"🔄 [6] New connection request: 9d8c8323-8ef7-4cdc-8182-7cad1165728c"}
+{"timestamp":"2026-03-13T22:22:38.731Z","level":"info","message":"✅ [6] Local connection established"}
+{"timestamp":"2026-03-13T22:22:38.732Z","level":"info","message":"👋 [6] Hello message sent"}
+{"timestamp":"2026-03-13T22:22:38.732Z","level":"info","message":"🔐 [6] Performing authentication"}
+{"timestamp":"2026-03-13T22:22:38.731Z","level":"info","message":"🤝 [6] Starting handshake"}
+{"timestamp":"2026-03-13T22:22:38.731Z","level":"info","message":"TIME END: local-connect-6"}
+{"timestamp":"2026-03-13T22:22:38.730Z","level":"info","message":"✅ [6] Remote connection established"}
+{"timestamp":"2026-03-13T22:22:38.811Z","level":"info","message":"TIME END: connection-6"}
+{"timestamp":"2026-03-13T22:22:38.810Z","level":"info","message":"✋ [6] Sending Accept message for 9d8c8323-8ef7-4cdc-8182-7cad1165728c"}
+{"timestamp":"2026-03-13T22:22:46.433Z","level":"info","message":"🔄 [7] New connection request: fbcf6f3d-4910-4b0d-adfc-e1c0c47c4d6a"}
+{"timestamp":"2026-03-13T22:22:46.434Z","level":"info","message":"TIME: connection-7"}
+{"timestamp":"2026-03-13T22:22:46.566Z","level":"info","message":"TIME END: remote-connect-7"}
+{"timestamp":"2026-03-13T22:22:46.567Z","level":"info","message":"📡 [7] Connecting to local localhost:5190"}
+{"timestamp":"2026-03-13T22:22:46.706Z","level":"info","message":"✅ [7] Authentication completed"}
+{"timestamp":"2026-03-13T22:22:46.434Z","level":"info","message":"TIME: remote-connect-7"}
+{"timestamp":"2026-03-13T22:22:46.706Z","level":"info","message":"✅ [7] Connection fbcf6f3d-4910-4b0d-adfc-e1c0c47c4d6a fully established and proxying"}
+{"timestamp":"2026-03-13T22:22:46.567Z","level":"info","message":"local-connect-7"}
+{"timestamp":"2026-03-13T22:22:46.706Z","level":"info","message":"🔄 [7] Starting data proxy"}
+{"timestamp":"2026-03-13T22:22:46.434Z","level":"info","message":"🌐 [7] Connecting to remote tun.testsprite.com:7300"}
+{"timestamp":"2026-03-13T22:22:46.434Z","level":"info","message":"🔗 [7] Starting handleConnection for fbcf6f3d-4910-4b0d-adfc-e1c0c47c4d6a"}
+{"timestamp":"2026-03-13T22:22:46.569Z","level":"info","message":"TIME END: local-connect-7"}
+{"timestamp":"2026-03-13T22:22:46.569Z","level":"info","message":"🔐 [7] Performing authentication"}
+{"timestamp":"2026-03-13T22:22:46.569Z","level":"info","message":"👋 [7] Hello message sent"}
+{"timestamp":"2026-03-13T22:22:46.569Z","level":"info","message":"✅ [7] Local connection established"}
+{"timestamp":"2026-03-13T22:22:46.569Z","level":"info","message":"🤝 [7] Starting handshake"}
+{"timestamp":"2026-03-13T22:22:46.567Z","level":"info","message":"✅ [7] Remote connection established"}
+{"timestamp":"2026-03-13T22:22:47.370Z","level":"info","message":"🔄 [8] New connection request: 2c6619d0-e1e4-4235-b561-91f082e5def5"}
+{"timestamp":"2026-03-13T22:22:46.706Z","level":"info","message":"TIME END: connection-7"}
+{"timestamp":"2026-03-13T22:22:46.706Z","level":"info","message":"✋ [7] Sending Accept message for fbcf6f3d-4910-4b0d-adfc-e1c0c47c4d6a"}
+{"timestamp":"2026-03-13T22:22:47.452Z","level":"info","message":"TIME END: remote-connect-8"}
+{"timestamp":"2026-03-13T22:22:47.371Z","level":"info","message":"TIME: connection-8"}
+{"timestamp":"2026-03-13T22:22:47.531Z","level":"info","message":"✋ [8] Sending Accept message for 2c6619d0-e1e4-4235-b561-91f082e5def5"}
+{"timestamp":"2026-03-13T22:22:47.452Z","level":"info","message":"📡 [8] Connecting to local localhost:5190"}
+{"timestamp":"2026-03-13T22:22:47.531Z","level":"info","message":"✅ [8] Authentication completed"}
+{"timestamp":"2026-03-13T22:22:47.371Z","level":"info","message":"🌐 [8] Connecting to remote tun.testsprite.com:7300"}
+{"timestamp":"2026-03-13T22:22:47.452Z","level":"info","message":"local-connect-8"}
+{"timestamp":"2026-03-13T22:22:47.532Z","level":"info","message":"TIME END: connection-8"}
+{"timestamp":"2026-03-13T22:22:47.896Z","level":"info","message":"🔄 [9] New connection request: d1cedf53-6a6b-4d74-9630-ddeb413da29c"}
+{"timestamp":"2026-03-13T22:22:47.897Z","level":"info","message":"🔗 [9] Starting handleConnection for d1cedf53-6a6b-4d74-9630-ddeb413da29c"}
+{"timestamp":"2026-03-13T22:22:48.020Z","level":"info","message":"TIME END: remote-connect-9"}
+{"timestamp":"2026-03-13T22:22:47.371Z","level":"info","message":"🔗 [8] Starting handleConnection for 2c6619d0-e1e4-4235-b561-91f082e5def5"}
+{"timestamp":"2026-03-13T22:22:47.372Z","level":"info","message":"TIME: remote-connect-8"}
+{"timestamp":"2026-03-13T22:22:48.117Z","level":"info","message":"✅ [9] Authentication completed"}
+{"timestamp":"2026-03-13T22:22:48.021Z","level":"info","message":"📡 [9] Connecting to local localhost:5190"}
+{"timestamp":"2026-03-13T22:22:47.454Z","level":"info","message":"TIME END: local-connect-8"}
+{"timestamp":"2026-03-13T22:22:47.455Z","level":"info","message":"🔐 [8] Performing authentication"}
+{"timestamp":"2026-03-13T22:22:47.452Z","level":"info","message":"✅ [8] Remote connection established"}
+{"timestamp":"2026-03-13T22:22:47.454Z","level":"info","message":"🤝 [8] Starting handshake"}
+{"timestamp":"2026-03-13T22:22:47.454Z","level":"info","message":"✅ [8] Local connection established"}
+{"timestamp":"2026-03-13T22:22:47.454Z","level":"info","message":"👋 [8] Hello message sent"}
+{"timestamp":"2026-03-13T22:22:47.897Z","level":"info","message":"🌐 [9] Connecting to remote tun.testsprite.com:7300"}
+{"timestamp":"2026-03-13T22:22:48.118Z","level":"info","message":"✅ [9] Connection d1cedf53-6a6b-4d74-9630-ddeb413da29c fully established and proxying"}
+{"timestamp":"2026-03-13T22:22:47.532Z","level":"info","message":"🔄 [8] Starting data proxy"}
+{"timestamp":"2026-03-13T22:22:47.532Z","level":"info","message":"✅ [8] Connection 2c6619d0-e1e4-4235-b561-91f082e5def5 fully established and proxying"}
+{"timestamp":"2026-03-13T22:22:48.020Z","level":"info","message":"✅ [9] Remote connection established"}
+{"timestamp":"2026-03-13T22:22:48.117Z","level":"info","message":"✋ [9] Sending Accept message for d1cedf53-6a6b-4d74-9630-ddeb413da29c"}
+{"timestamp":"2026-03-13T22:22:47.896Z","level":"info","message":"TIME: connection-9"}
+{"timestamp":"2026-03-13T22:22:47.897Z","level":"info","message":"TIME: remote-connect-9"}
+{"timestamp":"2026-03-13T22:22:48.022Z","level":"info","message":"🤝 [9] Starting handshake"}
+{"timestamp":"2026-03-13T22:22:48.021Z","level":"info","message":"local-connect-9"}
+{"timestamp":"2026-03-13T22:22:48.022Z","level":"info","message":"TIME END: local-connect-9"}
+{"timestamp":"2026-03-13T22:22:48.023Z","level":"info","message":"👋 [9] Hello message sent"}
+{"timestamp":"2026-03-13T22:22:48.022Z","level":"info","message":"✅ [9] Local connection established"}
+{"timestamp":"2026-03-13T22:22:48.023Z","level":"info","message":"🔐 [9] Performing authentication"}
+{"timestamp":"2026-03-13T22:22:48.118Z","level":"info","message":"🔄 [9] Starting data proxy"}
+{"timestamp":"2026-03-13T22:22:48.118Z","level":"info","message":"TIME END: connection-9"}
+{"timestamp":"2026-03-13T22:22:54.036Z","level":"info","message":"🔄 [10] New connection request: 6322b594-25d0-4d9f-a88c-fce5bcfc186a"}
+{"timestamp":"2026-03-13T22:22:54.119Z","level":"info","message":"✅ [10] Remote connection established"}
+{"timestamp":"2026-03-13T22:22:54.036Z","level":"info","message":"TIME: connection-10"}
+{"timestamp":"2026-03-13T22:22:54.206Z","level":"info","message":"✅ [10] Authentication completed"}
+{"timestamp":"2026-03-13T22:22:54.119Z","level":"info","message":"📡 [10] Connecting to local localhost:5190"}
+{"timestamp":"2026-03-13T22:22:54.207Z","level":"info","message":"🔄 [10] Starting data proxy"}
+{"timestamp":"2026-03-13T22:22:54.037Z","level":"info","message":"🌐 [10] Connecting to remote tun.testsprite.com:7300"}
+{"timestamp":"2026-03-13T22:22:54.119Z","level":"info","message":"TIME END: remote-connect-10"}
+{"timestamp":"2026-03-13T22:22:54.207Z","level":"info","message":"TIME END: connection-10"}
+{"timestamp":"2026-03-13T22:22:54.037Z","level":"info","message":"TIME: remote-connect-10"}
+{"timestamp":"2026-03-13T22:22:54.037Z","level":"info","message":"🔗 [10] Starting handleConnection for 6322b594-25d0-4d9f-a88c-fce5bcfc186a"}
+{"timestamp":"2026-03-13T22:22:54.119Z","level":"info","message":"local-connect-10"}
+{"timestamp":"2026-03-13T22:22:54.121Z","level":"info","message":"TIME END: local-connect-10"}
+{"timestamp":"2026-03-13T22:22:54.122Z","level":"info","message":"🤝 [10] Starting handshake"}
+{"timestamp":"2026-03-13T22:22:54.122Z","level":"info","message":"👋 [10] Hello message sent"}
+{"timestamp":"2026-03-13T22:22:54.122Z","level":"info","message":"🔐 [10] Performing authentication"}
+{"timestamp":"2026-03-13T22:22:54.121Z","level":"info","message":"✅ [10] Local connection established"}
+{"timestamp":"2026-03-13T22:22:54.206Z","level":"info","message":"✋ [10] Sending Accept message for 6322b594-25d0-4d9f-a88c-fce5bcfc186a"}
+{"timestamp":"2026-03-13T22:22:54.207Z","level":"info","message":"✅ [10] Connection 6322b594-25d0-4d9f-a88c-fce5bcfc186a fully established and proxying"}
+{"timestamp":"2026-03-13T22:22:55.615Z","level":"info","message":"TIME: connection-11"}
+{"timestamp":"2026-03-13T22:22:55.615Z","level":"info","message":"🌐 [11] Connecting to remote tun.testsprite.com:7300"}
+{"timestamp":"2026-03-13T22:22:55.775Z","level":"info","message":"✅ [11] Remote connection established"}
+{"timestamp":"2026-03-13T22:22:55.776Z","level":"info","message":"📡 [11] Connecting to local localhost:5190"}
+{"timestamp":"2026-03-13T22:22:55.614Z","level":"info","message":"🔄 [11] New connection request: 63a22910-2e01-41d9-b31c-38f1556082de"}
+{"timestamp":"2026-03-13T22:22:55.934Z","level":"info","message":"✅ [11] Authentication completed"}
+{"timestamp":"2026-03-13T22:22:55.934Z","level":"info","message":"✋ [11] Sending Accept message for 63a22910-2e01-41d9-b31c-38f1556082de"}
+{"timestamp":"2026-03-13T22:22:55.777Z","level":"info","message":"TIME END: local-connect-11"}
+{"timestamp":"2026-03-13T22:22:55.934Z","level":"info","message":"TIME END: connection-11"}
+{"timestamp":"2026-03-13T22:22:55.615Z","level":"info","message":"TIME: remote-connect-11"}
+{"timestamp":"2026-03-13T22:22:55.615Z","level":"info","message":"🔗 [11] Starting handleConnection for 63a22910-2e01-41d9-b31c-38f1556082de"}
+{"timestamp":"2026-03-13T22:22:55.777Z","level":"info","message":"🤝 [11] Starting handshake"}
+{"timestamp":"2026-03-13T22:22:55.776Z","level":"info","message":"local-connect-11"}
+{"timestamp":"2026-03-13T22:22:55.777Z","level":"info","message":"✅ [11] Local connection established"}
+{"timestamp":"2026-03-13T22:22:55.775Z","level":"info","message":"TIME END: remote-connect-11"}
+{"timestamp":"2026-03-13T22:22:55.778Z","level":"info","message":"🔐 [11] Performing authentication"}
+{"timestamp":"2026-03-13T22:22:55.778Z","level":"info","message":"👋 [11] Hello message sent"}
+{"timestamp":"2026-03-13T22:22:55.934Z","level":"info","message":"✅ [11] Connection 63a22910-2e01-41d9-b31c-38f1556082de fully established and proxying"}
+{"timestamp":"2026-03-13T22:22:55.934Z","level":"info","message":"🔄 [11] Starting data proxy"}
+{"timestamp":"2026-03-13T22:22:56.788Z","level":"info","message":"🔄 [12] New connection request: 53fbbe43-f47e-4cf1-9b1b-71dafe9424d1"}
+{"timestamp":"2026-03-13T22:22:56.788Z","level":"info","message":"TIME: connection-12"}
+{"timestamp":"2026-03-13T22:22:56.893Z","level":"info","message":"🔐 [12] Performing authentication"}
+{"timestamp":"2026-03-13T22:22:56.989Z","level":"info","message":"✅ [12] Authentication completed"}
+{"timestamp":"2026-03-13T22:22:56.788Z","level":"info","message":"TIME: remote-connect-12"}
+{"timestamp":"2026-03-13T22:22:56.890Z","level":"info","message":"TIME END: remote-connect-12"}
+{"timestamp":"2026-03-13T22:22:56.990Z","level":"info","message":"✋ [12] Sending Accept message for 53fbbe43-f47e-4cf1-9b1b-71dafe9424d1"}
+{"timestamp":"2026-03-13T22:22:56.788Z","level":"info","message":"🌐 [12] Connecting to remote tun.testsprite.com:7300"}
+{"timestamp":"2026-03-13T22:22:56.788Z","level":"info","message":"🔗 [12] Starting handleConnection for 53fbbe43-f47e-4cf1-9b1b-71dafe9424d1"}
+{"timestamp":"2026-03-13T22:22:56.890Z","level":"info","message":"✅ [12] Remote connection established"}
+{"timestamp":"2026-03-13T22:22:56.892Z","level":"info","message":"✅ [12] Local connection established"}
+{"timestamp":"2026-03-13T22:22:56.890Z","level":"info","message":"local-connect-12"}
+{"timestamp":"2026-03-13T22:22:56.890Z","level":"info","message":"📡 [12] Connecting to local localhost:5190"}
+{"timestamp":"2026-03-13T22:22:56.892Z","level":"info","message":"TIME END: local-connect-12"}
+{"timestamp":"2026-03-13T22:22:56.892Z","level":"info","message":"👋 [12] Hello message sent"}
+{"timestamp":"2026-03-13T22:22:56.892Z","level":"info","message":"🤝 [12] Starting handshake"}
+{"timestamp":"2026-03-13T22:22:57.614Z","level":"info","message":"TIME: connection-13"}
+{"timestamp":"2026-03-13T22:22:56.991Z","level":"info","message":"✅ [12] Connection 53fbbe43-f47e-4cf1-9b1b-71dafe9424d1 fully established and proxying"}
+{"timestamp":"2026-03-13T22:22:56.991Z","level":"info","message":"TIME END: connection-12"}
+{"timestamp":"2026-03-13T22:22:56.990Z","level":"info","message":"🔄 [12] Starting data proxy"}
+{"timestamp":"2026-03-13T22:22:57.614Z","level":"info","message":"🔄 [13] New connection request: 7e3791b7-0b4b-43cd-9860-55534da50c7b"}
+{"timestamp":"2026-03-13T22:22:57.614Z","level":"info","message":"TIME: remote-connect-13"}
+{"timestamp":"2026-03-13T22:22:58.052Z","level":"info","message":"TIME END: remote-connect-13"}
+{"timestamp":"2026-03-13T22:22:58.137Z","level":"info","message":"✋ [13] Sending Accept message for 7e3791b7-0b4b-43cd-9860-55534da50c7b"}
+{"timestamp":"2026-03-13T22:22:58.053Z","level":"info","message":"local-connect-13"}
+{"timestamp":"2026-03-13T22:22:58.138Z","level":"info","message":"🔄 [13] Starting data proxy"}
+{"timestamp":"2026-03-13T22:22:57.614Z","level":"info","message":"🌐 [13] Connecting to remote tun.testsprite.com:7300"}
+{"timestamp":"2026-03-13T22:22:57.614Z","level":"info","message":"🔗 [13] Starting handleConnection for 7e3791b7-0b4b-43cd-9860-55534da50c7b"}
+{"timestamp":"2026-03-13T22:22:58.053Z","level":"info","message":"✅ [13] Remote connection established"}
+{"timestamp":"2026-03-13T22:22:58.138Z","level":"info","message":"✅ [13] Connection 7e3791b7-0b4b-43cd-9860-55534da50c7b fully established and proxying"}
+{"timestamp":"2026-03-13T22:22:58.769Z","level":"info","message":"🔄 [14] New connection request: fc05ae0f-91f6-44ef-a551-1ab2c523a026"}
+{"timestamp":"2026-03-13T22:22:58.055Z","level":"info","message":"👋 [13] Hello message sent"}
+{"timestamp":"2026-03-13T22:22:58.053Z","level":"info","message":"📡 [13] Connecting to local localhost:5190"}
+{"timestamp":"2026-03-13T22:22:58.055Z","level":"info","message":"🔐 [13] Performing authentication"}
+{"timestamp":"2026-03-13T22:22:58.055Z","level":"info","message":"🤝 [13] Starting handshake"}
+{"timestamp":"2026-03-13T22:22:58.055Z","level":"info","message":"✅ [13] Local connection established"}
+{"timestamp":"2026-03-13T22:22:58.054Z","level":"info","message":"TIME END: local-connect-13"}
+{"timestamp":"2026-03-13T22:22:58.852Z","level":"info","message":"TIME END: remote-connect-14"}
+{"timestamp":"2026-03-13T22:22:58.137Z","level":"info","message":"✅ [13] Authentication completed"}
+{"timestamp":"2026-03-13T22:22:58.138Z","level":"info","message":"TIME END: connection-13"}
+{"timestamp":"2026-03-13T22:22:58.951Z","level":"info","message":"✅ [14] Authentication completed"}
+{"timestamp":"2026-03-13T22:22:58.852Z","level":"info","message":"📡 [14] Connecting to local localhost:5190"}
+{"timestamp":"2026-03-13T22:22:58.951Z","level":"info","message":"🔄 [14] Starting data proxy"}
+{"timestamp":"2026-03-13T22:22:58.769Z","level":"info","message":"🌐 [14] Connecting to remote tun.testsprite.com:7300"}
+{"timestamp":"2026-03-13T22:22:58.852Z","level":"info","message":"✅ [14] Remote connection established"}
+{"timestamp":"2026-03-13T22:22:58.951Z","level":"info","message":"✅ [14] Connection fc05ae0f-91f6-44ef-a551-1ab2c523a026 fully established and proxying"}
+{"timestamp":"2026-03-13T22:22:58.769Z","level":"info","message":"TIME: connection-14"}
+{"timestamp":"2026-03-13T22:22:58.769Z","level":"info","message":"🔗 [14] Starting handleConnection for fc05ae0f-91f6-44ef-a551-1ab2c523a026"}
+{"timestamp":"2026-03-13T22:22:58.769Z","level":"info","message":"TIME: remote-connect-14"}
+{"timestamp":"2026-03-13T22:22:58.853Z","level":"info","message":"✅ [14] Local connection established"}
+{"timestamp":"2026-03-13T22:22:58.853Z","level":"info","message":"TIME END: local-connect-14"}
+{"timestamp":"2026-03-13T22:22:58.853Z","level":"info","message":"🤝 [14] Starting handshake"}
+{"timestamp":"2026-03-13T22:22:58.853Z","level":"info","message":"👋 [14] Hello message sent"}
+{"timestamp":"2026-03-13T22:22:58.852Z","level":"info","message":"local-connect-14"}
+{"timestamp":"2026-03-13T22:22:58.854Z","level":"info","message":"🔐 [14] Performing authentication"}
+{"timestamp":"2026-03-13T22:22:58.951Z","level":"info","message":"✋ [14] Sending Accept message for fc05ae0f-91f6-44ef-a551-1ab2c523a026"}
+{"timestamp":"2026-03-13T22:22:58.951Z","level":"info","message":"TIME END: connection-14"}

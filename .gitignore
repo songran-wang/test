@@ -15,7 +15,6 @@ dist/
 *.local
 
 # TestSprite 运行时（含可能敏感配置）
-testsprite_tests/tmp/
 
 # IDE / OS
 .idea/
