@@ -1,0 +1,281 @@
+version: "2"
+type: backend
+tech_stack:
+  - Python
+  - FastAPI
+  - SQLAlchemy 2.0 (async)
+  - SQLite/PostgreSQL (asyncpg)
+  - JWT (python-jose)
+  - Pydantic v2
+  - passlib/bcrypt
+features:
+  - name: Health Check API
+    description: Basic and database health check endpoints
+    files:
+      - backend/app/api/routes/health.py
+      - backend/app/main.py
+    endpoints:
+      - method: GET
+        path: /api/v1/health
+        description: Basic health check
+        auth_required: false
+        response_schema:
+          "200": object with status, app, version, timestamp
+      - method: GET
+        path: /api/v1/health/db
+        description: Database connectivity check
+        auth_required: false
+        response_schema:
+          "200": object with status, database
+    depends_on: []
+  - name: Authentication API
+    description: Login, refresh token, and current user
+    files:
+      - backend/app/api/routes/auth.py
+      - backend/app/services/auth_service.py
+      - backend/app/schemas/auth.py
+    endpoints:
+      - method: POST
+        path: /api/v1/auth/login
+        description: Login with username/email and password
+        auth_required: false
+        request_schema:
+          body:
+            username: string
+            password: string
+        response_schema:
+          "200": Token (access_token, refresh_token, token_type, expires_in)
+          "401": Unauthorized
+      - method: POST
+        path: /api/v1/auth/refresh
+        description: Refresh access token
+        auth_required: false
+        request_schema:
+          body:
+            refresh_token: string
+        response_schema:
+          "200": Token
+          "401": Unauthorized
+      - method: GET
+        path: /api/v1/auth/me
+        description: Get current user info
+        auth_required: true
+        response_schema:
+          "200": UserResponse
+    depends_on: []
+  - name: User Management API
+    description: User registration and CRUD
+    files:
+      - backend/app/api/routes/users.py
+      - backend/app/services/user_service.py
+      - backend/app/models/user.py
+      - backend/app/schemas/user.py
+    endpoints:
+      - method: POST
+        path: /api/v1/users
+        description: Register new user
+        auth_required: false
+        request_schema:
+          body:
+            email: string
+            username: string
+            password: string
+            full_name: string
+        response_schema:
+          "201": UserResponse
+          "400": Validation or duplicate error
+      - method: GET
+        path: /api/v1/users
+        description: List users with pagination
+        auth_required: true
+        response_schema:
+          "200": PaginatedResponse UserResponse
+      - method: GET
+        path: /api/v1/users/{user_id}
+        description: Get user by ID
+        auth_required: true
+        response_schema:
+          "200": UserResponse
+          "404": Not found
+      - method: PATCH
+        path: /api/v1/users/{user_id}
+        description: Update user (self or admin)
+        auth_required: true
+        response_schema:
+          "200": UserResponse
+          "403": Forbidden
+          "404": Not found
+      - method: DELETE
+        path: /api/v1/users/{user_id}
+        description: Delete user (self or admin)
+        auth_required: true
+        response_schema:
+          "204": No content
+          "403": Forbidden
+          "404": Not found
+    depends_on:
+      - Authentication API
+  - name: Category Management API
+    description: Category CRUD and listing
+    files:
+      - backend/app/api/routes/categories.py
+      - backend/app/services/category_service.py
+      - backend/app/models/category.py
+      - backend/app/schemas/category.py
+    endpoints:
+      - method: POST
+        path: /api/v1/categories
+        description: Create category
+        auth_required: true
+        request_schema:
+          body:
+            name: string
+            slug: string
+            description: optional string
+        response_schema:
+          "201": CategoryResponse
+          "400": slug exists
+      - method: GET
+        path: /api/v1/categories
+        description: List all categories (optional parent_id filter)
+        auth_required: true
+        response_schema:
+          "200": list CategoryResponse
+      - method: GET
+        path: /api/v1/categories/paginated
+        description: List categories with pagination
+        auth_required: true
+        response_schema:
+          "200": PaginatedResponse CategoryResponse
+      - method: GET
+        path: /api/v1/categories/{category_id}
+        description: Get category by ID
+        auth_required: true
+        response_schema:
+          "200": CategoryResponse
+          "404": Not found
+      - method: PATCH
+        path: /api/v1/categories/{category_id}
+        description: Update category
+        auth_required: true
+        response_schema:
+          "200": CategoryResponse
+          "404": Not found
+      - method: DELETE
+        path: /api/v1/categories/{category_id}
+        description: Delete category
+        auth_required: true
+        response_schema:
+          "204": No content
+          "404": Not found
+    depends_on:
+      - Authentication API
+  - name: Item Management API
+    description: Product/item CRUD and listing
+    files:
+      - backend/app/api/routes/items.py
+      - backend/app/services/item_service.py
+      - backend/app/models/item.py
+      - backend/app/schemas/item.py
+    endpoints:
+      - method: POST
+        path: /api/v1/items
+        description: Create item (requires auth)
+        auth_required: true
+        request_schema:
+          body:
+            name: string
+            slug: string
+            description: optional string
+            price: number
+            category_id: optional string
+        response_schema:
+          "201": ItemResponse
+          "400": slug exists
+      - method: GET
+        path: /api/v1/items
+        description: List items with pagination and filters (category_id, is_active)
+        auth_required: false
+        response_schema:
+          "200": PaginatedResponse ItemResponse
+      - method: GET
+        path: /api/v1/items/{item_id}
+        description: Get item by ID
+        auth_required: false
+        response_schema:
+          "200": ItemResponse
+          "404": Not found
+      - method: GET
+        path: /api/v1/items/slug/{slug}
+        description: Get item by slug
+        auth_required: false
+        response_schema:
+          "200": ItemResponse
+          "404": Not found
+      - method: PATCH
+        path: /api/v1/items/{item_id}
+        description: Update item
+        auth_required: true
+        response_schema:
+          "200": ItemResponse
+          "404": Not found
+      - method: DELETE
+        path: /api/v1/items/{item_id}
+        description: Delete item
+        auth_required: true
+        response_schema:
+          "204": No content
+          "404": Not found
+    depends_on:
+      - Authentication API
+  - name: Order Management API
+    description: Order creation and CRUD
+    files:
+      - backend/app/api/routes/orders.py
+      - backend/app/services/order_service.py
+      - backend/app/models/order.py
+      - backend/app/schemas/order.py
+    endpoints:
+      - method: POST
+        path: /api/v1/orders
+        description: Create order
+        auth_required: true
+        request_schema:
+          body:
+            items: array of item_id and quantity
+            shipping_address: optional string
+        response_schema:
+          "201": OrderResponse
+          "400": Validation error
+      - method: GET
+        path: /api/v1/orders
+        description: List current user orders with pagination
+        auth_required: true
+        response_schema:
+          "200": PaginatedResponse OrderResponse
+      - method: GET
+        path: /api/v1/orders/admin
+        description: List all orders (admin only)
+        auth_required: true
+        response_schema:
+          "200": PaginatedResponse OrderResponse
+          "403": Forbidden
+      - method: GET
+        path: /api/v1/orders/{order_id}
+        description: Get order detail (owner or admin)
+        auth_required: true
+        response_schema:
+          "200": OrderResponse
+          "403": Forbidden
+          "404": Not found
+      - method: PATCH
+        path: /api/v1/orders/{order_id}
+        description: Update order (e.g. status, address)
+        auth_required: true
+        response_schema:
+          "200": OrderResponse
+          "403": Forbidden
+          "404": Not found
+    depends_on:
+      - Authentication API
+known_limitations: []

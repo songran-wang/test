@@ -1,96 +1,61 @@
-import { Routes, Route, Navigate } from 'react-router-dom'
-import { useAuth } from './contexts/AuthContext'
-import Layout from './components/Layout'
-import Home from './pages/Home'
-import Login from './pages/Login'
-import Register from './pages/Register'
-import Dashboard from './pages/Dashboard'
-import Users from './pages/Users'
-import Items from './pages/Items'
-import ItemDetail from './pages/ItemDetail'
-import Categories from './pages/Categories'
-import Orders from './pages/Orders'
-import OrderDetail from './pages/OrderDetail'
-import Profile from './pages/Profile'
-import NotFound from './pages/NotFound'
+import { useState, useEffect } from 'react'
 
-function ProtectedRoute({ children }: { children: React.ReactNode }) {
-  const { user, loading } = useAuth()
-  if (loading) {
-    return (
-      <div className="min-h-screen flex items-center justify-center">
-        <div className="animate-spin rounded-full h-12 w-12 border-t-2 border-b-2 border-primary-500" />
-      </div>
-    )
-  }
-  if (!user) {
-    return <Navigate to="/login" replace />
-  }
-  return <>{children}</>
-}
+const API = '/api'
+
+type Item = { id: number; title: string }
 
 export default function App() {
+  const [items, setItems] = useState<Item[]>([])
+  const [input, setInput] = useState('')
+  const [loading, setLoading] = useState(true)
+
+  const load = () => {
+    fetch(`${API}/items`)
+      .then((r) => r.json())
+      .then((d) => setItems(d.items || []))
+      .finally(() => setLoading(false))
+  }
+
+  useEffect(() => {
+    load()
+  }, [])
+
+  const add = (e: React.FormEvent) => {
+    e.preventDefault()
+    if (!input.trim()) return
+    fetch(`${API}/items`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ title: input.trim() }),
+    })
+      .then((r) => r.json())
+      .then(() => {
+        setInput('')
+        load()
+      })
+  }
+
   return (
-    <Routes>
-      <Route path="/" element={<Layout />}>
-        <Route index element={<Home />} />
-        <Route path="login" element={<Login />} />
-        <Route path="register" element={<Register />} />
-        <Route
-          path="dashboard"
-          element={
-            <ProtectedRoute>
-              <Dashboard />
-            </ProtectedRoute>
-          }
+    <div style={{ maxWidth: 400, margin: '40px auto', fontFamily: 'sans-serif' }}>
+      <h1>简易待办</h1>
+      <form onSubmit={add} style={{ display: 'flex', gap: 8, marginBottom: 16 }}>
+        <input
+          value={input}
+          onChange={(e) => setInput(e.target.value)}
+          placeholder="输入事项"
+          style={{ flex: 1, padding: 8 }}
         />
-        <Route
-          path="users"
-          element={
-            <ProtectedRoute>
-              <Users />
-            </ProtectedRoute>
-          }
-        />
-        <Route
-          path="items"
-          element={<Items />}
-        />
-        <Route path="items/:id" element={<ItemDetail />} />
-        <Route
-          path="categories"
-          element={
-            <ProtectedRoute>
-              <Categories />
-            </ProtectedRoute>
-          }
-        />
-        <Route
-          path="orders"
-          element={
-            <ProtectedRoute>
-              <Orders />
-            </ProtectedRoute>
-          }
-        />
-        <Route
-          path="orders/:id"
-          element={
-            <ProtectedRoute>
-              <OrderDetail />
-            </ProtectedRoute>
-          }
-        />
-        <Route
-          path="profile"
-          element={
-            <ProtectedRoute>
-              <Profile />
-            </ProtectedRoute>
-          }
-        />
-      </Route>
-      <Route path="*" element={<NotFound />} />
-    </Routes>
+        <button type="submit">添加</button>
+      </form>
+      {loading ? <p>加载中...</p> : (
+        <ul style={{ listStyle: 'none', padding: 0 }}>
+          {items.map((it) => (
+            <li key={it.id} style={{ padding: '8px 0', borderBottom: '1px solid #eee' }}>
+              {it.title}
+            </li>
+          ))}
+        </ul>
+      )}
+    </div>
   )
 }
